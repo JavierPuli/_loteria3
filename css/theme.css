@@ -1,0 +1,235 @@
+
+/* 1. Variables
+   ========================================================================== */
+
+/* Define colores para el tema claro (light theme) */
+body.light-theme {
+    --bg-color: #f8f9fa; 
+    --text-color: #212529; 
+    --card-bg-color: #ffffff; 
+    --card-border-color: #dee2e6; 
+    --link-color: #007B8A; 
+    --link-hover-color: #005F6B;
+    --secondary-bg-color: #e9ecef; 
+    --secondary-text-color: #495057;
+    --border-color: #ced4da;
+    --input-bg-color: #ffffff;
+    --input-border-color: #ced4da;
+}
+
+/* Define colores para el tema oscuro (dark theme) */
+body.dark-theme {
+    --bg-color: #1a1a1a; 
+    --text-color: #e8e6e3; 
+    --card-bg-color: #2c2c2c;
+    --card-border-color: #444444;
+    --link-color: #00A9A5; 
+    --link-hover-color: #007B8A;
+    --secondary-bg-color: #3a3a3a;
+    --secondary-text-color: #adb5bd;
+    --border-color: #444444;
+    --input-bg-color: #2c2c2c;
+    --input-border-color: #444444;
+}
+
+/* 2. Transiciones Globales
+   ========================================================================== */
+
+/* Transición suave para el color de fondo y el color del texto en el cuerpo y otros elementos */
+body, .card, .modal-content, .dropdown-menu, .form-control, .list-group-item, .btn {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* 3. Estilos Base
+   ========================================================================== */
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+a {
+    color: var(--link-color);
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+/* 4. Componentes de Bootstrap
+   ========================================================================== */
+
+/* -- Tarjetas (Cards) -- */
+.card {
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--card-border-color);
+    color: var(--text-color);
+}
+
+/* -- Modales -- */
+.modal-content {
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--card-border-color);
+    color: var(--text-color);
+}
+.modal-header {
+    border-bottom: 1px solid var(--card-border-color);
+}
+.modal-footer {
+    border-top: 1px solid var(--card-border-color);
+}
+
+/* -- Menús Desplegables (Dropdowns) -- */
+.dropdown-menu {
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--card-border-color);
+}
+.dropdown-item {
+    color: var(--text-color);
+}
+.dropdown-item:hover, .dropdown-item:focus {
+    color: var(--text-color);
+    background-color: var(--secondary-bg-color);
+}
+
+/* -- Tablas -- */
+.table {
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    --bs-table-accent-bg: var(--secondary-bg-color);
+    color: var(--text-color);
+}
+.table > :not(caption) > * > * {
+    background-color: var(--card-bg-color);
+    border-bottom-width: 1px;
+    box-shadow: inset 0 0 0 9999px var(--bs-table-accent-bg);
+}
+.dark-theme .table-light {
+    --bs-table-bg: var(--card-bg-color);
+    --bs-table-border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.dark-theme .table td, .dark-theme .table th {
+    color: #FFFFFF;
+}
+
+/* -- Cabeceras de tabla personalizadas -- */
+.table thead th {
+    background-color: var(--secondary-bg-color);
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* -- Formularios -- */
+.form-control {
+    background-color: var(--input-bg-color);
+    border: 1px solid var(--input-border-color);
+    color: var(--text-color);
+}
+.form-control:focus {
+    background-color: var(--input-bg-color);
+    color: var(--text-color);
+    border-color: var(--link-color);
+    box-shadow: 0 0 0 0.25rem rgba(var(--link-color), 0.25);
+}
+.form-select {
+    background-color: var(--input-bg-color);
+    border: 1px solid var(--input-border-color);
+    color: var(--text-color);
+}
+
+/* -- Grupos de Listas -- */
+.list-group-item {
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+/* 5. Barra de Navegación y Footer
+   ========================================================================== */
+
+/* Barra de navegación */
+.navbar {
+    --bs-navbar-color: var(--text-color);
+    --bs-navbar-hover-color: var(--link-hover-color);
+    --bs-navbar-brand-color: var(--text-color);
+    --bs-navbar-brand-hover-color: var(--text-color);
+    background-color: var(--card-bg-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-toggler {
+    border-color: transparent;
+}
+
+body.light-theme .navbar {
+    background-color: #003B46; 
+    --bs-navbar-color: #e8e6e3; 
+    --bs-navbar-hover-color: #ffffff;
+    --bs-navbar-brand-color: #e8e6e3;
+    --bs-navbar-brand-hover-color: #e8e6e3; 
+}
+
+
+
+/* Pie de página (Footer) */
+.footer .card {
+    background-color: var(--secondary-bg-color);
+    color: var(--secondary-text-color);
+}
+
+.footer .card a {
+    color: var(--link-color);
+}
+
+
+/* --- Ajustes Específicos para el Tema Oscuro --- */
+
+/* 1. Hace que las tarjetas en el contenido principal sean más claras */
+body.dark-theme .main-content .card {
+    background-color: #343a40;
+}
+
+/* 2. Hace que el fondo del FOOTER sea igual al del HEADER */
+body.dark-theme footer.footer {
+    background-color: var(--card-bg-color) !important; /* var(--card-bg-color) es #2c2c2c */
+}
+
+/* 3. Hace que las TARJETAS DENTRO del footer sean más claras */
+body.dark-theme .footer .card {
+    background-color: #343a40; 
+    border: 1px solid #444444; 
+}
+
+/* 6. Botón de Cambio de Tema
+   ========================================================================== */
+
+#theme-toggle {
+    background: #FFFFFF;
+    border: 1px solid transparent;
+    color: #212529; 
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+}
+
+#theme-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+#theme-toggle:active {
+    transform: scale(0.9);
+}
+
+#theme-toggle svg {
+    width: 20px;
+    height: 20px;
+}

@@ -1,0 +1,47 @@
+
+body {
+    /* Eliminamos la fuente de Google para que sea 100% local */
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    padding-top: 56px; /* Ajuste para la barra de navegación fija */
+    background-color: #f8f9fa; /* Un gris muy claro para el fondo */
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100vh;
+}
+
+.main-content {
+    display: grid;
+}
+
+/* Estilos para la sección principal de bienvenida (Hero) */
+.hero-section {
+    /* Ruta a la imagen local */
+    background: linear-gradient(rgba(0, 169, 165, 0.6), rgba(0, 169, 165, 0.6)), url('../img/fondo-loteria.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 10rem 0;
+    margin-bottom: 3rem;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 169, 165, 0.6);
+}
+
+/* Estilos para las tarjetas de sorteos */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 169, 165, 0.6) !important;
+}
+
+.card-title {
+    color: #007B8A; 
+}
+
+/* Estilos para el pie de página */
+
+footer p {
+    margin-bottom: 0.5rem;
+}
